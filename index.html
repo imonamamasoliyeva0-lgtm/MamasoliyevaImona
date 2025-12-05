@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <!-- 
+        Shaxsiy veb-sayt - index.html
+        Bu fayl asosiy HTML strukturasini o'z ichiga oladi.
+        Semantic HTML elementlar, SEO meta teglar va accessibility elementlar bilan.
+    -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Shaxsiy portfolio veb-sayt - Mening ish va ko'nikmalarim bilan tanishing">
+    <meta name="keywords" content="portfolio, shaxsiy sayt, ish, ko'nikmalar">
+    <meta name="author" content="Imona Mamasoliyeva">
+    <title>Shaxsiy Portfolio - Imona Mamasoliyeva</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Header qismi: logo, tagline va navigatsiya -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>Ism Familiya</h1>
+                    <p class="tagline">Veb-dizayner & Dasturchi</p>
+                </div>
+                
+                <!-- Hamburger menyu tugmasi (mobil uchun) -->
+                <button class="nav-toggle" id="navToggle" aria-label="Navigatsiya menyusini ochish/yopish" aria-expanded="false">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <!-- Navigatsiya menyu -->
+                <nav class="nav" id="mainNav" aria-label="Asosiy navigatsiya">
+                    <ul class="nav-list">
+                        <li><a href="#home" class="nav-link">Home</a></li>
+                        <li><a href="#about" class="nav-link">About</a></li>
+                        <li><a href="#skills" class="nav-link">Skills</a></li>
+                        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                        <li><a href="#contact" class="nav-link">Contact</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Dark mode toggle tugmasi -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Temani o'zgartirish">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Asosiy kontent -->
+    <main class="main">
+        <!-- Hero bo'limi: katta sarlavha, 6 burchakli rasm va kirish matni -->
+        <section id="home" class="hero section">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text fade-in">
+                        <h2 class="hero-title">Salom, men <span class="highlight">Imona Mamasoliyeva</span></h2>
+                        <p class="hero-description">
+                            Men veb-dizayn va dasturlash bo'yicha mutaxassis bo'lib, zamonaviy va funksional veb-saytlar yaratishga ixtisoslashganman.
+                        </p>
+                        <a href="#contact" class="btn btn-primary">Contact me</a>
+                    </div>
+                    <div class="hero-media fade-in">
+                        <div class="hero-avatar">
+                            <img src="rasm1.jpg" alt="Imona Mamasoliyeva - bosh sahifa rasm">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About bo'limi: rasm va bio matn -->
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section-title">About Me</h2>
+                <div class="about-content">
+                    <div class="about-image fade-in">
+                        <img src="rasm1.jpg" alt="Imona Mamasoliyeva - Portfolio rasm" loading="lazy">
+                    </div>
+                    <div class="about-text fade-in">
+                        <p>Men Andijon davlat universiteti fizika-matematika va IT fakultetining 3-kurs talabasiman.</p>
+                        <p>Men 3 yillik matematikadan tajribaga egaman,mening SAT sertifikatim bor, math qismi 780/800 ball.</p>
+                        <p>Bo'sh vaqtimda men yangiliklarni o'rganaman, o'z ustimda ishlayman.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills/Services bo'limi: ko'nikmalar grid ko'rinishda -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section-title">My Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon">💻</div>
+                        <h3 class="skill-title">Frontend Development</h3>
+                        <p class="skill-description">HTML, CSS, JavaScript va modern frameworklar bilan ishlash</p>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon">🎨</div>
+                        <h3 class="skill-title">Web Design</h3>
+                        <p class="skill-description">Zamonaviy va responsiv dizayn yaratish</p>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon">📱</div>
+                        <h3 class="skill-title">Mobile Development</h3>
+                        <p class="skill-description">Mobil qurilmalar uchun optimallashtirilgan saytlar</p>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon">⚡</div>
+                        <h3 class="skill-title">Performance</h3>
+                        <p class="skill-description">Tez yuklanadigan va samarali saytlar yaratish</p>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon">🔍</div>
+                        <h3 class="skill-title">SEO Optimization</h3>
+                        <p class="skill-description">Qidiruv tizimlari uchun optimallashtirish</p>
+                    </div>
+                    <div class="skill-card fade-in">
+                        <div class="skill-icon">🛠️</div>
+                        <h3 class="skill-title">Problem Solving</h3>
+                        <p class="skill-description">Murakkab muammolarni hal qilish</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio bo'limi: loyihalar kartalar ko'rinishida -->
+        <section id="portfolio" class="portfolio section">
+            <div class="container">
+                <h2 class="section-title">My Portfolio</h2>
+                <div class="portfolio-grid">
+                    <div class="portfolio-card fade-in">
+                        <div class="portfolio-image">
+                            <img src="https://via.placeholder.com/600x400" alt="Portfolio loyiha 1" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <p class="portfolio-description">Zamonaviy korporativ veb-sayt loyihasi</p>
+                                <a href="#" class="portfolio-link" aria-label="Loyiha haqida batafsil">Ko'rish</a>
+                            </div>
+                        </div>
+                        <h3 class="portfolio-title">E-commerce Website</h3>
+                    </div>
+                    <div class="portfolio-card fade-in">
+                        <div class="portfolio-image">
+                            <img src="https://via.placeholder.com/600x400" alt="Portfolio loyiha 2" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <p class="portfolio-description">Mobil ilova dizayni va frontend</p>
+                                <a href="#" class="portfolio-link" aria-label="Loyiha haqida batafsil">Ko'rish</a>
+                            </div>
+                        </div>
+                        <h3 class="portfolio-title">Mobile App Design</h3>
+                    </div>
+                    <div class="portfolio-card fade-in">
+                        <div class="portfolio-image">
+                            <img src="https://via.placeholder.com/600x400" alt="Portfolio loyiha 3" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <p class="portfolio-description">Landing page yangi mahsulot uchun</p>
+                                <a href="#" class="portfolio-link" aria-label="Loyiha haqida batafsil">Ko'rish</a>
+                            </div>
+                        </div>
+                        <h3 class="portfolio-title">Product Landing Page</h3>
+                    </div>
+                    <div class="portfolio-card fade-in">
+                        <div class="portfolio-image">
+                            <img src="https://via.placeholder.com/600x400" alt="Portfolio loyiha 4" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <p class="portfolio-description">Blog platformasi full-stack loyihasi</p>
+                                <a href="#" class="portfolio-link" aria-label="Loyiha haqida batafsil">Ko'rish</a>
+                            </div>
+                        </div>
+                        <h3 class="portfolio-title">Blog Platform</h3>
+                    </div>
+                    <div class="portfolio-card fade-in">
+                        <div class="portfolio-image">
+                            <img src="https://via.placeholder.com/600x400" alt="Portfolio loyiha 5" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <p class="portfolio-description">Portfolio veb-sayt dizayni</p>
+                                <a href="#" class="portfolio-link" aria-label="Loyiha haqida batafsil">Ko'rish</a>
+                            </div>
+                        </div>
+                        <h3 class="portfolio-title">Portfolio Website</h3>
+                    </div>
+                    <div class="portfolio-card fade-in">
+                        <div class="portfolio-image">
+                            <img src="https://via.placeholder.com/600x400" alt="Portfolio loyiha 6" loading="lazy">
+                            <div class="portfolio-overlay">
+                                <p class="portfolio-description">Dashboard va analytics platforma</p>
+                                <a href="#" class="portfolio-link" aria-label="Loyiha haqida batafsil">Ko'rish</a>
+                            </div>
+                        </div>
+                        <h3 class="portfolio-title">Dashboard Design</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact bo'limi: aloqa formasi va tezkor kontaktlar -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section-title">Contact Me</h2>
+                <p class="contact-intro">
+                    Savol yoki taklifingiz bo‘lsa, quyidagi forma orqali to‘g‘ridan-to‘g‘ri menga yuboring.
+                </p>
+        
+                <div class="contact-inner">
+                    <div class="contact-card">
+                        <div class="success-message" id="successMessage" tabindex="-1">
+                            ✅ Xabaringiz muvaffaqiyatli yuborildi!
+                        </div>
+        
+                        <form class="contact-form" id="contactForm">
+        
+                            <div class="form-group">
+                                <label for="name">Ismingiz</label>
+                                <input type="text" id="name" required>
+                            </div>
+        
+                            <div class="form-group">
+                                <label for="email">Email</label>
+                                <input type="email" id="email" required>
+                            </div>
+        
+                            <div class="form-group">
+                                <label for="message">Xabar</label>
+                                <textarea id="message" rows="5" required></textarea>
+                            </div>
+        
+                            <button type="submit" class="btn btn-primary">
+                                Xabar yuborish
+                            </button>
+        
+                        </form>
+                    </div>
+        
+                    <div class="contact-card">
+                        <h3>Tezkor kontaktlar</h3>
+                        <div class="contact-links">
+                            <a href="https://t.me/faith_oo5" target="_blank" class="contact-link">Telegram</a>
+                            <a href="https://instagram.com/faith_oo5" target="_blank" class="contact-link">Instagram</a>
+                            <a href="tel:+998889882124" class="contact-link">Telefon</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <!-- Footer: ijtimoiy linklar va copyright -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="social-links">
+                    <a href="#" class="social-link" aria-label="Facebook profil">
+                        <span class="social-icon">Facebook</span>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Twitter profil">
+                        <span class="social-icon">Twitter</span>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn profil">
+                        <span class="social-icon">LinkedIn</span>
+                    </a>
+                    <a href="#" class="social-link" aria-label="GitHub profil">
+                        <span class="social-icon">GitHub</span>
+                    </a>
+                </div>
+                <p class="copyright">&copy; 2024 Imona Mamasoliyeva. Barcha huquqlar himoyalangan.</p>
+            </div>
+            <!-- Back to top tugmasi -->
+            <button class="back-to-top" id="backToTop" aria-label="Yuqoriga qaytish">
+                ↑
+            </button>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
